@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(241, 239, 239);
+  padding: 20px;
+}
+
+.tab-container {
+  background: white;
+  padding: 15px;
+  width: 80%;
+  margin: auto;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-transform: uppercase;
+  color: rgb(110, 109, 108);
+}
+.tab-links {
+  overflow: hidden;
+  border-bottom: 2px solid #ddd;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  outline: none;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.tab-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.tab-btn.active {
+  border-bottom: 2px solid #3498db;
+  font-weight: bold;
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+  padding: 15px 0;
+}
